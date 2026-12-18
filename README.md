@@ -1,189 +1,191 @@
-<!-- Header banner -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Pranav%20RK&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Developer%20%7C%20Building%20Intelligent%20Systems&descAlignY=58&descSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1a1b26,100:24283b&height=230&section=header&text=Pranav%20RK&fontSize=58&fontColor=c0caf5&fontAlignY=38&animation=fadeIn&desc=AI%2FML%20Developer%20%C2%B7%20Computer%20Science%20Student&descSize=19&descColor=7aa2f7&descAlignY=60" width="100%" alt="Pranav RK header" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Computer+Science+%26+Engineering+Student;GenAI+%7C+LLMs+%7C+RAG+%7C+AI+Agents;I+build+AI+systems%2C+not+just+call+APIs;Building+today.+Innovating+tomorrow." alt="Typing SVG" />
+<a href="https://github.com/sirpranav08-cmyk">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=760&height=40&lines=I+build+intelligent+systems+and+AI-powered+applications;Generative+AI+%C2%B7+LLMs+%C2%B7+RAG+%C2%B7+AI+Agents;AI+System+Architecture+%C2%B7+NLP+%C2%B7+Computer+Vision;Currently+building+VERONICA+AI" alt="Typing animation" />
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-pranavrk.netlify.app-0f2027?style=for-the-badge&logo=netlify&logoColor=00C7B7)](https://pranavrk.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-rk--pranav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rk-pranav)
-[![GitHub](https://img.shields.io/badge/GitHub-sirpranav08-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sirpranav08)
-
-![Profile Views](https://komarev.com/ghpvc/?username=sirpranav08&label=Profile%20Views&color=2c5364&style=flat-square)
+<a href="https://pranavrk.netlify.app"><img src="https://img.shields.io/badge/Portfolio-pranavrk.netlify.app-1a1b26?style=flat-square&logo=netlify&logoColor=7aa2f7&labelColor=24283b" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/rk-pranav"><img src="https://img.shields.io/badge/LinkedIn-rk--pranav-1a1b26?style=flat-square&logo=linkedin&logoColor=7aa2f7&labelColor=24283b" alt="LinkedIn" /></a>
+<a href="https://github.com/sirpranav08-cmyk"><img src="https://img.shields.io/badge/GitHub-sirpranav08--cmyk-1a1b26?style=flat-square&logo=github&logoColor=7aa2f7&labelColor=24283b" alt="GitHub" /></a>
+<img src="https://komarev.com/ghpvc/?username=sirpranav08-cmyk&label=Profile+Views&color=24283b&style=flat-square&labelColor=1a1b26" alt="Profile views" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I'm a **Computer Science & Engineering student** at **Karpagam College of Engineering**, passionate about Artificial Intelligence, Machine Learning and Generative AI. I like experimenting with AI architectures, building intelligent assistants, and turning ideas into practical applications.
+I build intelligent systems, AI-powered applications, and practical solutions using modern AI architectures.
 
-```python
-class Pranav:
-    role     = "AI/ML Developer & CSE Student"
-    focus    = ["Generative AI", "LLMs", "RAG", "AI Agents", "NLP", "Computer Vision"]
-    building = "VERONICA - an intelligent personal AI ecosystem"
-    seeking  = "AI/ML Engineering & Software Development opportunities"
-    mindset  = "Don't just use technology. Understand it, build it, make it useful."
-```
+I'm a **B.E. Computer Science and Engineering** student at **Karpagam College of Engineering**, focused on building AI systems end to end rather than only calling APIs.
 
-- 🔭 Currently building **VERONICA**, my personal AI assistant ecosystem
-- 🧠 Exploring **AI Agents, LLMs, RAG, Machine Learning and AI Systems**
-- 💼 Open to **internships & fresher roles** in AI/ML Engineering and Software Development
-- 🌱 Learning, building and improving every day
+**Interests:** Artificial Intelligence · Machine Learning · Generative AI · Large Language Models · Retrieval-Augmented Generation (RAG) · AI Agents · Natural Language Processing · Computer Vision · AI System Architecture
+
+I'm looking for internship and fresher opportunities in **AI/ML Engineering** and **Software Development**.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-**Languages**
+**Programming**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1a1b26?style=flat-square&logo=python&logoColor=7aa2f7&labelColor=24283b)
+![Java](https://img.shields.io/badge/Java-1a1b26?style=flat-square&logo=openjdk&logoColor=7aa2f7&labelColor=24283b)
+![C](https://img.shields.io/badge/C-1a1b26?style=flat-square&logo=c&logoColor=7aa2f7&labelColor=24283b)
+![C++](https://img.shields.io/badge/C++-1a1b26?style=flat-square&logo=cplusplus&logoColor=7aa2f7&labelColor=24283b)
+![JavaScript](https://img.shields.io/badge/JavaScript-1a1b26?style=flat-square&logo=javascript&logoColor=7aa2f7&labelColor=24283b)
+![Rust](https://img.shields.io/badge/Rust-1a1b26?style=flat-square&logo=rust&logoColor=7aa2f7&labelColor=24283b)
 
-**AI / Machine Learning**
+**AI / ML**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-0A66C2?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-2C5364?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-FF6F00?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-1a1b26?style=flat-square&logo=pytorch&logoColor=7aa2f7&labelColor=24283b)
+![Generative AI](https://img.shields.io/badge/Generative_AI-1a1b26?style=flat-square&logo=googlegemini&logoColor=7aa2f7&labelColor=24283b)
+![LLMs](https://img.shields.io/badge/LLMs-1a1b26?style=flat-square&logo=huggingface&logoColor=7aa2f7&labelColor=24283b)
+![RAG](https://img.shields.io/badge/RAG-1a1b26?style=flat-square&logo=databricks&logoColor=7aa2f7&labelColor=24283b)
+![AI Agents](https://img.shields.io/badge/AI_Agents-1a1b26?style=flat-square&logo=probot&logoColor=7aa2f7&labelColor=24283b)
 
 **Development**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-1a1b26?style=flat-square&logo=react&logoColor=7aa2f7&labelColor=24283b)
+![Node.js](https://img.shields.io/badge/Node.js-1a1b26?style=flat-square&logo=nodedotjs&logoColor=7aa2f7&labelColor=24283b)
+![Express.js](https://img.shields.io/badge/Express.js-1a1b26?style=flat-square&logo=express&logoColor=7aa2f7&labelColor=24283b)
+![FastAPI](https://img.shields.io/badge/FastAPI-1a1b26?style=flat-square&logo=fastapi&logoColor=7aa2f7&labelColor=24283b)
 
-**Databases & Tools**
+**Tools & Databases**
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-1a1b26?style=flat-square&logo=mongodb&logoColor=7aa2f7&labelColor=24283b)
+![Git](https://img.shields.io/badge/Git-1a1b26?style=flat-square&logo=git&logoColor=7aa2f7&labelColor=24283b)
+![GitHub](https://img.shields.io/badge/GitHub-1a1b26?style=flat-square&logo=github&logoColor=7aa2f7&labelColor=24283b)
+![Linux](https://img.shields.io/badge/Linux-1a1b26?style=flat-square&logo=linux&logoColor=7aa2f7&labelColor=24283b)
+![VS Code](https://img.shields.io/badge/VS_Code-1a1b26?style=flat-square&logo=visualstudiocode&logoColor=7aa2f7&labelColor=24283b)
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-
-### 🤖 VERONICA AI
-Intelligent personal AI assistant ecosystem with voice, memory, AI agents and automation.
-
-`Status: Active` · `Python` `AI Agents`
-
+      <h3><a href="https://github.com/sirpranav08-cmyk/VERONICA-AI">VERONICA AI</a></h3>
+      <p>My flagship personal AI ecosystem, built as an evolving platform rather than a chatbot.</p>
+      <ul>
+        <li>Voice interaction</li>
+        <li>Persistent memory</li>
+        <li>Multi-agent architecture</li>
+        <li>LLM and RAG integration</li>
+        <li>Desktop automation and personal productivity</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
-
-### 🌌 COSMOS
-AI-supported astronomical FITS image analysis: image differencing, motion estimation, WCS coordinate conversion and candidate detection. Built for NASA Space Apps Challenge 2026.
-
-[📂 Repository](https://github.com/sirpranav08-cmyk/cosmos) · `Python`
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### 📜 TAMIRA AI
-AI-powered Tamil and Indic history knowledge engine.
-
-`Status: In development`
-
-    </td>
-    <td width="50%" valign="top">
-
-### 🌿 TAMIZH MARUTHUVAM AI
-A bilingual platform exploring traditional Tamil medicine knowledge.
-
-`Status: Concept`
-
+      <h3><a href="https://github.com/sirpranav08-cmyk/Personal-Responsive-Artificial-Neural-Orchestrator-and-Reasoning-Architecture-PRANORA-">PRANORA</a></h3>
+      <p>Experimental AI orchestration and reasoning architecture.</p>
+      <ul>
+        <li>Rust-based development</li>
+        <li>AI orchestration</li>
+        <li>Reasoning architecture</li>
+        <li>Experimental agent infrastructure</li>
+      </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-
-### 🧩 PRANORA
-An experimental AI orchestration and reasoning architecture.
-
-`Status: Experimental`
-
+      <h3><a href="https://github.com/sirpranav08-cmyk/cosmos">COSMOS</a></h3>
+      <p>Astronomical data analysis project built for NASA Space Apps Challenge 2026.</p>
+      <ul>
+        <li>FITS image analysis</li>
+        <li>Image differencing and motion estimation</li>
+        <li>WCS coordinate conversion</li>
+        <li>Astronomical candidate detection</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
-
-### 📈 CodeTrack
-A competitive programming progress and tracking platform.
-
-`Status: Project`
-
+      <h3><a href="https://github.com/sirpranav08-cmyk/CodeTrack">CodeTrack</a></h3>
+      <p>Competitive programming tracking platform for AtCoder and Codeforces.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>TAMIRA AI</h3>
+      <p>Tamil and Indic history knowledge engine.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>TAMIZH MARUTHUVAM AI</h3>
+      <p>Bilingual Tamil-English platform exploring traditional Tamil medicine knowledge.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-## 💼 Experience
+## Professional Experience
 
-| Role | Organization | When | What I did |
-|---|---|---|---|
-| **AI Agent Developer Intern** | Queens Of Change Foundation | Nov 2026 | Built 3 AI agents |
-| **AI Engineer Intern** (Industrial Placement) | The AI Signal | Sep 2026 | Researched, cleaned and deduplicated data into a catalogue of **992 AI tools** (name, URL, logo, description) |
-| **Data Visualisation Associate** | Excelerate | Jul 2026 | Completed a data visualisation project to guidelines |
+**AI Agent Developer Intern** · Queens Of Change Foundation
+*October 2026 – Present*
+- Developed three AI agents.
+
+**AI Engineer Intern** · The AI Signal
+*September – October 2026*
+- Researched and curated 992 AI tools.
+- Organised and deduplicated tool information, including names, websites, logos, and descriptions.
+
+**Data Visualisation Associate** · Excelerate
+*July 2026*
+- Completed a data visualisation project according to the provided guidelines.
 
 ---
 
-## 🏆 Achievements
+## Achievements
 
-- 🎓 **Google Student Ambassador Program 2026**: Selected
-- 🌠 **NASA Space Apps Challenge 2026**: Participant (team codeforindia)
-- 📡 **NPTEL - Internet of Things**: 12-week course
+- **Google Student Ambassador Program 2026**: Selected
+- **NASA Space Apps Challenge 2026**: Global Nominee
+- **NPTEL Internet of Things**: Completed 12-week course
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sirpranav08&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sirpranav08&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sirpranav08-cmyk&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=1a1b26" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sirpranav08-cmyk&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=sirpranav08&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=sirpranav08-cmyk&theme=tokyonight&hide_border=true&background=1a1b26" alt="Contribution streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sirpranav08-cmyk&theme=tokyo-night&hide_border=true&bg_color=1a1b26&area=true" alt="Contribution activity graph" />
 
 </div>
 
 ---
 
-## 🎯 Currently
+## Currently Building
 
-| | |
+| Project | Focus |
 |---|---|
-| 🔨 **Building** | VERONICA, COSMOS, TAMIRA AI |
-| 📚 **Learning** | LLMs, RAG, AI Agents, ML systems |
-| 🎯 **Goal** | AI/ML Engineer building real AI systems |
-| 📫 **Reach me** | [LinkedIn](https://linkedin.com/in/rk-pranav) · [Portfolio](https://pranavrk.netlify.app) |
+| **VERONICA AI** | Voice, memory, multi-agent architecture and automation |
+| **PRANORA** | Rust-based AI orchestration and reasoning architecture |
+| **COSMOS** | Astronomical FITS image analysis |
+| **TAMIRA AI** | Tamil and Indic history knowledge engine |
 
 ---
 
+## Connect With Me
+
+<a href="https://pranavrk.netlify.app"><img src="https://img.shields.io/badge/Portfolio-1a1b26?style=for-the-badge&logo=netlify&logoColor=7aa2f7&labelColor=24283b" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/rk-pranav"><img src="https://img.shields.io/badge/LinkedIn-1a1b26?style=for-the-badge&logo=linkedin&logoColor=7aa2f7&labelColor=24283b" alt="LinkedIn" /></a>
+<a href="https://github.com/sirpranav08-cmyk"><img src="https://img.shields.io/badge/GitHub-1a1b26?style=for-the-badge&logo=github&logoColor=7aa2f7&labelColor=24283b" alt="GitHub" /></a>
+
+---
+
+## Philosophy
+
+> Don't just use technology. Understand it, build it, and make it useful.
+
 <div align="center">
 
-> *"Don't just use technology. Understand it, build it, and make it useful."*
-
-**Building today. Innovating tomorrow.** 🚀
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24283b,50:1a1b26,100:0f172a&height=110&section=footer" width="100%" alt="Footer" />
 
 </div>
